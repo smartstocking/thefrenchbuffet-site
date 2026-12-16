@@ -217,6 +217,15 @@
       });
     }
 
+    /* ---------- Gallery "show more" toggle ---------- */
+    const galleryMoreBtn = document.getElementById('galleryMoreBtn');
+    if(galleryMoreBtn){
+      galleryMoreBtn.addEventListener('click', ()=>{
+        document.querySelectorAll('.masonry-hidden').forEach(el=> el.classList.remove('masonry-hidden'));
+        galleryMoreBtn.style.display = 'none';
+      });
+    }
+
     /* ---------- Lightbox for images ---------- */
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightboxImg');
