@@ -148,6 +148,7 @@ h3{font-size:22px}
 .gallery-section{background:var(--cream-2)}
 
 .masonry{column-count:4;column-gap:16px;margin-top:28px}
+.masonry-hidden{display:none}
 @media(max-width:1024px){.masonry{column-count:3}}
 @media(max-width:680px){.masonry{column-count:2}}
 .masonry-item{
