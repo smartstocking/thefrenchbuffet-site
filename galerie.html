@@ -38,217 +38,224 @@
     <a href="index.html" class="logo">
       <img src="img/logo.png" alt="The French Buffet" class="logo-img">
     </a>
-    <a href="index.html#top" class="btn btn-outline btn-sm">← Zurück zur Startseite</a>
+    <div class="header-actions">
+      <div class="lang-switch" id="langSwitch">
+        <button type="button" data-lang="de" class="lang-btn active">DE</button>
+        <button type="button" data-lang="en" class="lang-btn">EN</button>
+        <button type="button" data-lang="fr" class="lang-btn">FR</button>
+      </div>
+      <a href="index.html#top" class="btn btn-outline btn-sm" data-i18n="gallery.backhome">← Zurück zur Startseite</a>
+    </div>
   </div>
 </header>
 
 <section class="section gallery-section" id="galerie-complete" style="padding-top:64px">
   <div class="container">
-    <p class="eyebrow center light">GALERIE</p>
-    <h2 class="center">Alle unsere Kreationen</h2>
+    <p class="eyebrow center light" data-i18n="gallery.eyebrow">GALERIE</p>
+    <h2 class="center" data-i18n="gallery.allTitle">Alle unsere Kreationen</h2>
 
     <div class="masonry" id="masonry">
       <div class="masonry-item">
         <video muted loop playsinline preload="metadata" poster="img/gallery-office-morrisonfoerster.jpg">
           <source src="video/buffet-spread.mp4" type="video/mp4">
         </video>
-        <div class="masonry-overlay"><span>Firmenevent · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.video1">Firmenevent · Berlin</span></div>
         <button class="play-btn" aria-label="Play">▶</button>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-crepe-station.webp" type="image/webp"><img src="img/gallery-crepe-station.jpg" loading="lazy" alt="Live-Crêpe-Station Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Live-Crêpe-Station</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.crepe">Live-Crêpe-Station</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-crepe-christmas.jpg" loading="lazy" alt="Live-Crêpe-Station bei Weihnachtsfeier">
-        <div class="masonry-overlay"><span>Live-Crêpe-Station · Weihnachtsfeier</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.crepechristmas">Live-Crêpe-Station · Weihnachtsfeier</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-dessert-shrimp-buffet.jpg" loading="lazy" alt="Süßes Buffet mit Garnelenspießen">
-        <div class="masonry-overlay"><span>Süßes Buffet &amp; Garnelenspieße</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.dessertshrimp">Süßes Buffet &amp; Garnelenspieße</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-boat-chef-grill.webp" type="image/webp"><img src="img/gallery-boat-chef-grill.jpg" loading="lazy" alt="Chef beim Grillen auf dem Schiff"></picture>
-        <div class="masonry-overlay"><span>Live-Grill auf dem Schiff</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.boatchef">Live-Grill auf dem Schiff</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-tomahawk-grill.webp" type="image/webp"><img src="img/gallery-tomahawk-grill.jpg" loading="lazy" alt="Tomahawk Steak vom Grill"></picture>
-        <div class="masonry-overlay"><span>Live-Grill · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.tomahawk">Live-Grill · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-boat-buffet-river.webp" type="image/webp"><img src="img/gallery-boat-buffet-river.jpg" loading="lazy" alt="Buffet auf dem Schiff"></picture>
-        <div class="masonry-overlay"><span>Buffet auf dem Schiff · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.boatbuffet">Buffet auf dem Schiff · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-chef.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-chef.jpg" loading="lazy" alt="Finaler Feinschliff beim Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Finaler Feinschliff</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.chefplating">Finaler Feinschliff</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-tiered-display.webp" type="image/webp"><img src="img/gallery-tiered-display.jpg" loading="lazy" alt="Etagen-Buffet"></picture>
-        <div class="masonry-overlay"><span>Etagen-Buffet · Gala</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.tiered">Etagen-Buffet · Gala</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-canape-office-lamp.jpg" loading="lazy" alt="Canapé-Buffet im Büro mit stilvoller Deko">
-        <div class="masonry-overlay"><span>Canapé-Buffet · Büro</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.canapeoffice">Canapé-Buffet · Büro</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-apero-cave-1.jpg" loading="lazy" alt="Apéro-Fingerfood in historischem Weinkeller">
-        <div class="masonry-overlay"><span>Apéro-Buffet · Weinkeller</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.aperocave">Apéro-Buffet · Weinkeller</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-plated-tajine.webp" type="image/webp"><img src="img/gallery-plated-tajine.jpg" loading="lazy" alt="Angerichtetes Tajine-Gericht"></picture>
-        <div class="masonry-overlay"><span>Angerichtet · Gala</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.tajine">Angerichtet · Gala</span></div>
       </div>
       <div class="masonry-item">
         <video muted loop playsinline preload="metadata" poster="img/gallery-garden-buffet-video-poster.jpg">
           <source src="video/garden-buffet-service.mp4" type="video/mp4">
         </video>
-        <div class="masonry-overlay"><span>Gartenempfang · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.video3">Gartenempfang · Berlin</span></div>
         <button class="play-btn" aria-label="Play">▶</button>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-peach-prosciutto.webp" type="image/webp"><img src="img/gallery-peach-prosciutto.jpg" loading="lazy" alt="Pfirsich mit Serrano-Schinken Gala"></picture>
-        <div class="masonry-overlay"><span>Pfirsich mit Serrano-Schinken · Gala</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.peachprosciutto">Pfirsich mit Serrano-Schinken · Gala</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-morrisonfoerster.webp" type="image/webp"><img src="img/gallery-office-morrisonfoerster.jpg" loading="lazy" alt="Firmenevent Kanzlei Berlin"></picture>
-        <div class="masonry-overlay"><span>Firmenevent · Kanzlei Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.morrisonfoerster">Firmenevent · Kanzlei Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-grill-patties.webp" type="image/webp"><img src="img/gallery-grill-patties.jpg" loading="lazy" alt="Live-Grill Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Live-Grill · Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.grill">Live-Grill · Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-spread-1.webp" type="image/webp"><img src="img/gallery-office-spread-1.jpg" loading="lazy" alt="Firmenevent Buffet"></picture>
-        <div class="masonry-overlay"><span>Firmenevent · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.office1">Firmenevent · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-steak-frites.webp" type="image/webp"><img src="img/gallery-steak-frites.jpg" loading="lazy" alt="Steak Frites Buffet"></picture>
-        <div class="masonry-overlay"><span>Steak Frites · Business Lunch</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.steakfrites">Steak Frites · Business Lunch</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-spread-2.webp" type="image/webp"><img src="img/gallery-office-spread-2.jpg" loading="lazy" alt="Business Lunch Buffet"></picture>
-        <div class="masonry-overlay"><span>Business Lunch · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.office2">Business Lunch · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-outdoor-spread.webp" type="image/webp"><img src="img/gallery-outdoor-spread.jpg" loading="lazy" alt="Outdoor Firmenevent Buffet"></picture>
-        <div class="masonry-overlay"><span>Outdoor Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.outdoor">Outdoor Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-spread-3.webp" type="image/webp"><img src="img/gallery-office-spread-3.jpg" loading="lazy" alt="Business Lunch Tartelettes"></picture>
-        <div class="masonry-overlay"><span>Business Lunch · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.office3">Business Lunch · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-boat-hosts.webp" type="image/webp"><img src="img/gallery-boat-hosts.jpg" loading="lazy" alt="Apéro auf dem Schiff"></picture>
-        <div class="masonry-overlay"><span>Apéro auf dem Schiff · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.boathosts">Apéro auf dem Schiff · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-spread-4.webp" type="image/webp"><img src="img/gallery-office-spread-4.jpg" loading="lazy" alt="Firmenevent Empfang"></picture>
-        <div class="masonry-overlay"><span>Empfang · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.office4">Empfang · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <video muted loop playsinline preload="metadata" poster="img/gallery-fridge-spread.jpg">
           <source src="video/cupcakes.mp4" type="video/mp4">
         </video>
-        <div class="masonry-overlay"><span>Süßes Buffet · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.video2">Süßes Buffet · Berlin</span></div>
         <button class="play-btn" aria-label="Play">▶</button>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-boat-detail.webp" type="image/webp"><img src="img/gallery-boat-detail.jpg" loading="lazy" alt="Boot Detail"></picture>
-        <div class="masonry-overlay"><span>MS Diesel · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.boatdetail">MS Diesel · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-spread.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-spread.jpg" loading="lazy" alt="Firmenevent Buffet Kanzlei Berlin"></picture>
-        <div class="masonry-overlay"><span>Firmenevent · Kanzlei Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.mfspread">Firmenevent · Kanzlei Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-croquettes.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-croquettes.jpg" loading="lazy" alt="Kroketten Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Kroketten · Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.mfcroquettes">Kroketten · Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-tortillas.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-tortillas.jpg" loading="lazy" alt="Mini-Tortillas Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Mini-Tortillas · Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.mftortillas">Mini-Tortillas · Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-potatoes.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-potatoes.jpg" loading="lazy" alt="Kartoffel-Spargel-Pfanne Firmenevent"></picture>
-        <div class="masonry-overlay"><span>Kartoffel-Spargel-Pfanne · Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.mfpotatoes">Kartoffel-Spargel-Pfanne · Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-morrisonfoerster-piping.webp" type="image/webp"><img src="img/gallery-morrisonfoerster-piping.jpg" loading="lazy" alt="Dessert-Finish Kanzlei Berlin"></picture>
-        <div class="masonry-overlay"><span>Dessert-Finish · Kanzlei Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.mfpiping">Dessert-Finish · Kanzlei Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-quiche-trays.webp" type="image/webp"><img src="img/gallery-quiche-trays.jpg" loading="lazy" alt="Mini-Quiches Gala"></picture>
-        <div class="masonry-overlay"><span>Mini-Quiches · Gala</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.quiche">Mini-Quiches · Gala</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-kitchen-flambe.webp" type="image/webp"><img src="img/gallery-kitchen-flambe.jpg" loading="lazy" alt="Flambieren in unserer Küche"></picture>
-        <div class="masonry-overlay"><span>In unserer Küche</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.flambe">In unserer Küche</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-kitchen-prep.webp" type="image/webp"><img src="img/gallery-kitchen-prep.jpg" loading="lazy" alt="Vorbereitung in unserer Küche"></picture>
-        <div class="masonry-overlay"><span>Frisch zubereitet</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.kitchenprep">Frisch zubereitet</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-office-jars-spread.webp" type="image/webp"><img src="img/gallery-office-jars-spread.jpg" loading="lazy" alt="Business Lunch Buffet mit Quiches und Verrinen"></picture>
-        <div class="masonry-overlay"><span>Business Lunch · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.officejars">Business Lunch · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-garden-buffet-service.webp" type="image/webp"><img src="img/gallery-garden-buffet-service.jpg" loading="lazy" alt="Gartenempfang mit Fingerfood"></picture>
-        <div class="masonry-overlay"><span>Gartenempfang · Fingerfood</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.gardenservice">Gartenempfang · Fingerfood</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-quiche-verrines-overhead.webp" type="image/webp"><img src="img/gallery-quiche-verrines-overhead.jpg" loading="lazy" alt="Quiches und Verrinen von oben"></picture>
-        <div class="masonry-overlay"><span>Quiches &amp; Verrinen</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.quicheverrines">Quiches &amp; Verrinen</span></div>
       </div>
       <div class="masonry-item">
         <picture><source srcset="img/gallery-bagels-quiche-spread.webp" type="image/webp"><img src="img/gallery-bagels-quiche-spread.jpg" loading="lazy" alt="Bagels und Quiches Buffet"></picture>
-        <div class="masonry-overlay"><span>Bagels &amp; Quiches · Firmenevent</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.bagelsquiche">Bagels &amp; Quiches · Firmenevent</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-business-event.jpg" loading="lazy" alt="Business-Event mit Catering">
-        <div class="masonry-overlay"><span>Business-Event · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.businessevent">Business-Event · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-onsite-service.jpg" loading="lazy" alt="Service vor Ort beim Kunden">
-        <div class="masonry-overlay"><span>Service vor Ort</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.onsite">Service vor Ort</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-apero-cave-2.jpg" loading="lazy" alt="Apéro-Fingerfood in historischem Weinkeller, Detailansicht">
-        <div class="masonry-overlay"><span>Apéro-Buffet · Weinkeller</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.aperocave">Apéro-Buffet · Weinkeller</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-canape-office.jpg" loading="lazy" alt="Canapé-Buffet mit Salaten im Büro">
-        <div class="masonry-overlay"><span>Canapé-Buffet · Büro</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.canapeoffice">Canapé-Buffet · Büro</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-breakfast-office.jpg" loading="lazy" alt="Frühstücks-Catering im Büro">
-        <div class="masonry-overlay"><span>Frühstücks-Catering im Büro</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.breakfastoffice">Frühstücks-Catering im Büro</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-office-breakfast-long.jpg" loading="lazy" alt="Business-Frühstück mit Bagels, Croissants und Gebäck">
-        <div class="masonry-overlay"><span>Business-Frühstück · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.breakfastlong">Business-Frühstück · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-office-breakfast-long2.jpg" loading="lazy" alt="Business-Frühstück Buffet, weitere Ansicht">
-        <div class="masonry-overlay"><span>Business-Frühstück · Berlin</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.breakfastlong">Business-Frühstück · Berlin</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-breakfast-buffet.jpg" loading="lazy" alt="Frühstücksbuffet für Firmenevent">
-        <div class="masonry-overlay"><span>Frühstücksbuffet</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.breakfastbuffet">Frühstücksbuffet</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-fingerfood.jpg" loading="lazy" alt="Fingerfood und Vorspeisen">
-        <div class="masonry-overlay"><span>Fingerfood &amp; Vorspeisen</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.fingerfood">Fingerfood &amp; Vorspeisen</span></div>
       </div>
       <div class="masonry-item">
         <img src="img/gallery-new-cheese-patisserie.jpg" loading="lazy" alt="Käse- und Patisserie-Auswahl">
-        <div class="masonry-overlay"><span>Käse &amp; Patisserie</span></div>
+        <div class="masonry-overlay"><span data-i18n="gallery.cap.cheesepatisserie">Käse &amp; Patisserie</span></div>
       </div>
     </div>
 
     <div class="center" style="margin-top:28px">
-      <a href="index.html#anfragen" class="btn btn-primary">MEIN EVENT PLANEN</a>
+      <a href="index.html#anfragen" class="btn btn-primary" data-i18n="gallery.cta">MEIN EVENT PLANEN</a>
     </div>
   </div>
 </section>
@@ -259,8 +266,8 @@
       <p class="logo footer-logo">
         <img src="img/logo.png" alt="The French Buffet" class="logo-img footer-logo-img">
       </p>
-      <p class="eyebrow">FRANZÖSISCHE GASTRONOMIE · BERLIN</p>
-      <p class="muted">Authentisches französisches Catering für Firmenevents und Empfänge in Berlin.</p>
+      <p class="eyebrow" data-i18n="footer.tag">FRANZÖSISCHE GASTRONOMIE · BERLIN</p>
+      <p class="muted" data-i18n="footer.desc">Authentisches französisches Catering für Firmenevents und Empfänge in Berlin.</p>
       <div class="socials">
         <a href="https://wa.me/4917679938472" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.4-4.6A8.5 8.5 0 1 1 8.6 19.4L3 21Z"/><path d="M8.7 9.6c0 3.1 2.6 5.7 5.7 5.7.5 0 .9-.3 1-.8l.2-.9a.7.7 0 0 0-.4-.8l-1.3-.6a.7.7 0 0 0-.8.2l-.4.5c-.9-.5-1.6-1.2-2.1-2.1l.5-.4a.7.7 0 0 0 .2-.8l-.6-1.3a.7.7 0 0 0-.8-.4l-.9.2c-.5.1-.8.5-.8 1Z"/></svg></a>
         <a href="https://instagram.com/thefrenchbuffet" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg></a>
@@ -268,27 +275,27 @@
       </div>
     </div>
     <div>
-      <p class="footer-heading">NAVIGATION</p>
-      <a href="index.html#geschichte">Unsere Geschichte</a>
-      <a href="index.html#galerie">Galerie</a>
-      <a href="index.html#referenzen">Referenzen</a>
-      <a href="index.html#angebote">Angebote</a>
-      <a href="index.html#weihnachten">Weihnachten</a>
-      <a href="index.html#anfragen">Anfragen</a>
+      <p class="footer-heading" data-i18n="footer.nav">NAVIGATION</p>
+      <a href="index.html#geschichte" data-i18n="nav.story">Unsere Geschichte</a>
+      <a href="index.html#galerie" data-i18n="nav.gallery">Galerie</a>
+      <a href="index.html#referenzen" data-i18n="nav.reviews">Referenzen</a>
+      <a href="index.html#angebote" data-i18n="nav.offers">Angebote</a>
+      <a href="index.html#weihnachten" data-i18n="nav.christmas">Weihnachten</a>
+      <a href="index.html#anfragen" data-i18n="nav.cta2">Anfragen</a>
     </div>
     <div>
-      <p class="footer-heading">KONTAKT</p>
+      <p class="footer-heading" data-i18n="footer.contact">KONTAKT</p>
       <a href="mailto:contact@thefrenchbuffet.de">contact@thefrenchbuffet.de</a>
       <a href="tel:+4917679938472">+49 176 7993 8472</a>
       <a href="https://wa.me/4917679938472" target="_blank" rel="noopener">WhatsApp</a>
-      <p class="muted small">Erreichbar von 8:30 bis 21 Uhr</p>
+      <p class="muted small" data-i18n="footer.hours">Erreichbar von 8:30 bis 21 Uhr</p>
     </div>
   </div>
   <div class="container footer-bottom">
     <p>&copy; 2026 The French Buffet · Oumar Sow · Berlin</p>
     <div class="footer-legal">
-      <a href="impressum.html">Impressum</a>
-      <a href="datenschutz.html">Datenschutz</a>
+      <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+      <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
       <a href="agb.html">AGB</a>
     </div>
   </div>
@@ -301,6 +308,7 @@
   <img id="lightboxImg" src="" alt="">
 </div>
 
+<script src="js/translations.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
