@@ -90,6 +90,9 @@
         'analytics_storage': 'granted'
       });
     }
+    if(window.uetq){
+      window.uetq.push('consent', 'update', { 'ad_storage': 'granted' });
+    }
   }
 
   function initCookieConsent(){
